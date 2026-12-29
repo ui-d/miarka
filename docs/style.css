@@ -130,6 +130,7 @@ details[open] p{animation:appear .22s ease-out}
 .end .btn:hover{box-shadow:0 4px 12px #112a2730}
 .foot{background:#102e24;color:#e9efdf}
 .foot a:hover{color:white}
+.foot span a{text-decoration:underline;text-underline-offset:3px}
 .foot .brand svg{fill:#217560}
 [data-theme=night] .sky{background-image:linear-gradient(var(--haze) 3%,transparent 40%),url(night.webp)}
 [data-theme=night] .sky:before{background:radial-gradient(ellipse 42% 25% at 10% 62%,#022c2b 0%,transparent 84%)}
